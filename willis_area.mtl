@@ -1,0 +1,8 @@
+# Material for CityBuildings
+newmtl BuildingMat
+Ka 0.15 0.15 0.15
+Kd 0.60 0.60 0.60
+Ks 0.05 0.05 0.05
+Ns 10.0
+d 1.0
+illum 2
